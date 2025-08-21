@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GET FLY !</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+    body { background-color: #000; color: #fff; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 50px; border-bottom: 1px solid #444;
+      position: sticky; top: 0; background-color: #000; z-index: 1000;
+    }
+    header h1 { font-size: 2rem; letter-spacing: 2px; }
+    nav a { color: #fff; text-decoration: none; margin-left: 30px; font-weight: 500; transition: color 0.3s; }
+    nav a:hover { color: #ffcc00; }
+    .hero { display: flex; align-items: center; justify-content: center; height: 100vh; background: url('https://images.unsplash.com/photo-1503264116251-35a269479413?fit=crop&w=1950&q=80') center/cover no-repeat; text-align: center; }
+    .hero h2 { font-size: 4rem; background: rgba(0,0,0,0.5); padding: 20px; border-radius: 10px; }
+    .content { padding: 50px; text-align: center; }
+    footer { text-align: center; padding: 30px; border-top: 1px solid #444; background-color: #000; color: #888; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>GET FLY !</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>GET FLY !</h2>
+  </section>
+
+  <section class="content" id="about">
+    <h3>About GET FLY !</h3>
+    <p>Welcome to your brand website! Customize this section to tell people about your brand.</p>
+  </section>
+
+  <section class="content" id="contact">
+    <h3>Contact Us</h3>
+    <p>Put your contact info or social media links here.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 GET FLY ! All Rights Reserved
+  </footer>
+
+</body>
+</html>
